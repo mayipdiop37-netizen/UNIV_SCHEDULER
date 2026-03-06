@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.SalleController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Gestion des Salles"/>
+
+    <TextField fx:id="nomSalleField" promptText="Nom de la salle"/>
+
+    <TextField fx:id="capaciteField" promptText="Capacité"/>
+
+    <Button text="Ajouter Salle" onAction="#ajouterSalle"/>
+
+    <TableView fx:id="tableSalle">
+
+        <columns>
+
+            <TableColumn fx:id="colId" text="ID"/>
+
+            <TableColumn fx:id="colNom" text="Nom"/>
+
+            <TableColumn fx:id="colCapacite" text="Capacité"/>
+
+        </columns>
+
+    </TableView>
+
+</VBox>
